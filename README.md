@@ -2,7 +2,7 @@
 
 A ComfyUI extension that lets you toggle launch flags and restart the server from the UI instead of "endless" exiting and launching new batch files.
 
-![](Q:\Stub\ComfyUI-ReStartupFlags.png)
+![Launch Flags Popup](images/ComfyUI-ReStartupFlags1.png)
 
 ## Why?
 
