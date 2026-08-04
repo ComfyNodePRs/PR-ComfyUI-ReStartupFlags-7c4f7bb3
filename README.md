@@ -52,7 +52,7 @@ cd ComfyUI/custom_nodes
 git clone https://github.com/seeker-ktf/ComfyUI-ReStartupFlags.git
 ```
 
-Restart ComfyUI. A rocket icon should appear in the top bar next tot he bookmarks icon.
+Restart ComfyUI. A rocket icon should appear in the top bar next to where the ComfyUI Manager goes.
 
 No additional dependencies are required.
 
