@@ -16,7 +16,10 @@ The restart uses the same mechanism as ComfyUI Manager, so it behaves identicall
 
 ## Supported Flags
 
+There are a lot of [startup flags](https://docs.comfy.org/development/comfyui-server/startup-flags) but the ones currently supported are listed below. 
+
 **Attention Method** (mutually exclusive)
+
 - `--use-pytorch-cross-attention`
 - `--use-sage-attention`
 - `--use-flash-attention`
@@ -35,6 +38,7 @@ The restart uses the same mechanism as ComfyUI Manager, so it behaves identicall
 - `--disable-smart-memory`
 
 **--fast Options**
+
 - Enable all, or pick individually: `fp16_accumulation`, `fp8_matrix_mult`, `cublas_ops`, `autotune`
 
 The popup reads the current flags from `sys.argv` on each open, so it always reflects how the server was actually launched.
