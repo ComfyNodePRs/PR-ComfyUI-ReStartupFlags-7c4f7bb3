@@ -45,16 +45,16 @@ Clone or download this repo into your ComfyUI `custom_nodes` directory:
 
 ```
 cd ComfyUI/custom_nodes
-git clone https://github.com/YOUR_USERNAME/ComfyUI-ReStartupFlags.git
+git clone https://github.com/seeker-ktf/ComfyUI-ReStartupFlags.git
 ```
 
-Restart ComfyUI. A rocket icon should appear in the top bar.
+Restart ComfyUI. A rocket icon should appear in the top bar next tot he bookmarks icon.
 
 No additional dependencies are required.
 
 ## Adding New Flags
 
-Feedback is welcome |This is really just a hack for my personal use that other people were interested in so I loaded it here. If you'd like me to look at adding other flags, drop me a line. However, if you want to make the changes yourself:
+Feedback is welcome. This is really just a hack for my personal use that other people were interested in so I loaded it here. If you'd like me to look at adding other flags, drop me a line. However, if you want to make the changes yourself:
 
 Edit `__init__.py` and add entries to the appropriate list:
 
