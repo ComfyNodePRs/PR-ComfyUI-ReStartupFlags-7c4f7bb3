@@ -1,0 +1,15 @@
+[project]
+name = "comfyui-restartupflags"
+version = "1.0.0"
+description = "Toggle launch flags and restart ComfyUI from the UI"
+license = "Apache-2.0"
+readme = "README.md"
+requires-python = ">=3.9"
+
+[project.urls]
+Repository = "https://github.com/seeker-ktf/ComfyUI-ReStartupFlags"
+
+[tool.comfy]
+PublisherId = "seeker-ktf"
+DisplayName = "ReStartupFlags"
+Icon = ""
