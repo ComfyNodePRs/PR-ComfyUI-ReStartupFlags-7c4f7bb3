@@ -1,7 +1,7 @@
 [project]
 name = "comfyui-restartupflags"
 version = "1.0.0"
-description = "Toggle launch flags and restart ComfyUI from the UI"
+description = "Toggle launch flags and restart ComfyUI from the UI. This can be especially usefull on RunPod or other cloud services but works locally too."
 license = "Apache-2.0"
 readme = "README.md"
 requires-python = ">=3.9"
