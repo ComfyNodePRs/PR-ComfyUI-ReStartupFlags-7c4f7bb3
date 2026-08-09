@@ -45,7 +45,11 @@ The popup reads the current flags from `sys.argv` on each open, so it always ref
 
 ## Installation
 
-Clone or download this repo into your ComfyUI `custom_nodes` directory:
+Install ReStartupFlags from **ComfyUI Manager**. 
+
+----or---
+
+If you want to install it the manual way, clone or download this repo into your ComfyUI `custom_nodes` directory:
 
 ```
 cd ComfyUI/custom_nodes
