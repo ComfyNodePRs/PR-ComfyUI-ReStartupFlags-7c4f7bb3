@@ -1,6 +1,6 @@
 [project]
 name = "comfyui-restartupflags"
-version = "1.0.0"
+version = "1.0.3"
 description = "Toggle launch flags (like Sage on/off, fast accumulations, etc.) and restart ComfyUI from the UI. This can be especially usefull on RunPod or other cloud services but works locally too."
 license = "Apache-2.0"
 readme = "README.md"
